@@ -1,22 +1,4 @@
 {
-  "updatedAt": "2026-12-11T19:50:23.049Z",
-  "items": [
-    {
-      "id": "brutalist-atrium-light",
-      "category": "prompts",
-      "title": "Brutalist Concrete Atrium Study",
-      "summary": "Architectural monochrome lighting prompt calibrated for sharp geometric shadows.",
-      "description": "Engineered to produce museum-grade architectural photography with stark directional skylight beams, raw board-formed concrete texture, and Leica Monochrom silver-gelatin contrast without artificial color casts.",
-      "imageUrl": "./src/assets/images/prompt_brutalist_arch_1797006040560.jpg",
-      "promptText": "Minimalist pure black and white architectural photography of a brutalist concrete museum atrium, dramatic geometric overhead skylight beams cutting through shadow, lone human silhouette on concrete staircase for scale, Leica M11 Monochrom, 28mm Summilux f/2.8, sharp micro-contrast, silver gelatin tonal range, no color tint --ar 4:3 --style raw",
-      "meta": {
-        "model": "Midjourney v6 / Flux.1",
-        "format": "Raw Photography",
-        "aspectRatio": "4:3"
-      },
-      "views": 0,
-      "featured": true,
-      "createdAt": "2026-12-09"
-    }
-  ]
+  "updatedAt": "2026-12-11T19:50:26.834Z",
+  "items": []
 }
