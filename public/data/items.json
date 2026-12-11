@@ -1,24 +1,6 @@
 {
-  "updatedAt": "2026-12-11T19:31:04.853Z",
+  "updatedAt": "2026-12-11T19:50:23.049Z",
   "items": [
-    {
-      "id": "monolith-focus",
-      "category": "apps",
-      "title": "Monolith Focus",
-      "summary": "Zero-distraction Swiss typographic Pomodoro timer and deep-work session tracker.",
-      "description": "Monolith Focus strips away gamified clutter in favor of pure monochrome focus intervals. Built for designers, engineers, and writers who want a lightweight menu-bar utility with keyboard-first shortcuts, crisp tabular timers, and offline session logs.",
-      "imageUrl": "./src/assets/images/app_monolith_preview_1797006043206.jpg",
-      "downloadUrl": "./downloads/monolith-focus-v2.4.1-spec.txt",
-      "meta": {
-        "version": "v2.4.1",
-        "size": "14.2 MB",
-        "platform": "macOS / Windows",
-        "license": "Freeware"
-      },
-      "views": 0,
-      "featured": true,
-      "createdAt": "2026-12-08"
-    },
     {
       "id": "brutalist-atrium-light",
       "category": "prompts",
@@ -29,8 +11,8 @@
       "promptText": "Minimalist pure black and white architectural photography of a brutalist concrete museum atrium, dramatic geometric overhead skylight beams cutting through shadow, lone human silhouette on concrete staircase for scale, Leica M11 Monochrom, 28mm Summilux f/2.8, sharp micro-contrast, silver gelatin tonal range, no color tint --ar 4:3 --style raw",
       "meta": {
         "model": "Midjourney v6 / Flux.1",
-        "aspectRatio": "4:3",
-        "format": "Raw Photography"
+        "format": "Raw Photography",
+        "aspectRatio": "4:3"
       },
       "views": 0,
       "featured": true,
