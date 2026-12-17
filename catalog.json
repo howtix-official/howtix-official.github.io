@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T04:21:21.622Z",
+  "updatedAt": "2026-12-17T12:39:14.100Z",
   "items": [
     {
       "id": "monetization-alert",
@@ -7,6 +7,8 @@
       "title": "monetization alert",
       "summary": "monetization alert — 2 Videos",
       "description": "monetization alert — 2 Videos",
+      "videoUrl": "https://youtu.be/oEJVzINVdIA",
+      "videoTitle": "YouTube মনিটাইজেশন বিষয়ে এখনই সতর্ক হোন! Reused Content Do & Don't + Appeal Guide",
       "videos": [
         {
           "id": "youtube-reused-content-do-dont-appeal-guide-1",
@@ -21,8 +23,6 @@
           "platform": "facebook"
         }
       ],
-      "videoUrl": "https://youtu.be/oEJVzINVdIA",
-      "videoTitle": "YouTube মনিটাইজেশন বিষয়ে এখনই সতর্ক হোন! Reused Content Do & Don't + Appeal Guide",
       "meta": {},
       "views": 0,
       "featured": false,
